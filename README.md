@@ -1,16 +1,79 @@
 ## Hi there 👋
 
-<!--
-**kanthnaveen21/kanthnaveen21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# I'm Naveen Kanth Munagala
 
-Here are some ideas to get you started:
+### Power BI & SSRS Developer | Hyderabad, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+Turning raw data into automated dashboards and decision-ready reports.
+
+I have around 4 years of experience in **SQL Server, Power BI and SSRS**, specializing in interactive dashboard development, data modelling and ETL workflows. I turn complex data into actionable insights through data visualization, KPI reporting and business intelligence solutions.
+
+---
+
+## 🛠️ Tech Stack
+
+| Area | Tools |
+|---|---|
+| **Reporting & Visualization** | Power BI, SSRS, Report Builder, Looker Studio |
+| **Database & ETL** | MS SQL Server, T-SQL, SSIS, Power Query |
+| **Data Modeling** | Star Schema, Snowflake Schema, Fact & Dimension Tables |
+| **Spreadsheets & Scripting** | Advanced Excel, Google Sheets, Python (Pandas) |
+
+---
+
+## 💡 What I Do
+
+- **Power BI:** interactive dashboards, DAX measures, data modelling, Row-Level Security (RLS), gateway refresh scheduling, publishing to Power BI Service
+- **SSRS:** table, matrix, drill-down, drill-through, sub-report, parameterized and cascading reports; email subscriptions and scheduled delivery
+- **SSIS:** ETL packages with Data Flow, Lookup, SCD and Derived Column transformations; package scheduling and deployment
+- **SQL:** CTEs, joins, views, window/ranking functions, temp tables, query optimization
+- **Excel:** advanced formulas, automated reports, KPI trackers and scorecards
+
+---
+
+## 📁 Repository Contents
+
+## 📁 Repository Contents
+
+| Folder | Description |
+
+| `/Excel` | Excel workbooks: dynamic sales dashboards, KPI trackers, pivot tables, and analytical models |
+| `/PowerBI` | Power BI (`.pbix`) files: interactive dashboards, Star schema data models, and DAX measures |
+
+---
+
+### Featured Projects
+
+| Project | Tools | Description |
+
+| **Walmart Retail Analytics** | Power BI, DAX, Power Query, Star Schema Modeling | Multi-page retail analytics report featuring Executive Overview, Product Performance, Customer Insights, and Data Modeling on synthetic Walmart-style retail data. |
+| **Interactive Excel Sales Dashboard** | Microsoft Excel, Pivot Tables, Slicers, KPI Cards, Formulas | Interactive sales reporting model analyzing 2,700+ order records across 4 regions with dynamic KPI metrics (Revenue, Gross Profit, Units Sold), category breakdowns, and country-level filtering. |
+| **Workforce Attendance Management System** | Power BI, DAX, Power Query, Excel Source Data | HR analytics dashboard tracking workforce headcount, attendance rate %, sick leave %, and work-from-home trends with employee and date slicers. |
+
+
+## 💼 Experience Highlights
+
+- **Senior Software Engineer, Clover Infotech**: Power BI and SSRS development, RLS management, report migration, SSRS monitoring dashboard
+- **Associate, PhysicsWallah**: KPI dashboards for enrolments, revenue and attendance using Power BI, Excel and Python
+- **Cognizant Technology Solutions**: Power BI and Looker Studio dashboards, SSIS ETL support, MBR/QBR/YBR reporting, team scorecards
+- 🏆 Recognized for Excellent Performance (June 2025) for innovative dashboards
+
+---
+
+## 🎓 Education
+
+B.Tech (Mechanical), KKR & KSR Institute of Technology and Sciences (2019 – 2022)
+
+---
+
+## 📫 Connect With Me
+
+- 📧 Email: kanthnaveen21@gmail.com
+- 💼 LinkedIn: linkedin.com/in/naveen-m-307b6b1b7
+- 📍 Hyderabad, India
+
+---
+
+⭐ If you find these projects useful, feel free to star the repository!
+
 -->
