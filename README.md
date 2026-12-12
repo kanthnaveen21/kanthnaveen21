@@ -41,6 +41,7 @@ I have around 4 years of experience in **SQL Server, Power BI and SSRS**, specia
 | Folder | Description |
 
 | `/Excel` | Excel workbooks: dynamic sales dashboards, KPI trackers, pivot tables, and analytical models |
+
 | `/PowerBI` | Power BI (`.pbix`) files: interactive dashboards, Star schema data models, and DAX measures |
 
 ---
@@ -54,6 +55,28 @@ I have around 4 years of experience in **SQL Server, Power BI and SSRS**, specia
 | **Interactive Excel Sales Dashboard** | Microsoft Excel, Pivot Tables, Slicers, KPI Cards, Formulas | Interactive sales reporting model analyzing 2,700+ order records across 4 regions with dynamic KPI metrics (Revenue, Gross Profit, Units Sold), category breakdowns, and country-level filtering. |
 
 | **Workforce Attendance Management System** | Power BI, DAX, Power Query, Excel Source Data | HR analytics dashboard tracking workforce headcount, attendance rate %, sick leave %, and work-from-home trends with employee and date slicers. |
+
+| **🧑‍💼 HR Analytics: End-to-End BI Project**
+
+An end-to-end data pipeline that turns raw HR data into an interactive Power BI dashboard.
+
+**Architecture**
+
+`Raw Data (Excel/CSV)` ➜ `SSIS (ETL)` ➜ `MS SQL Server (Data Warehouse)` ➜ `Power BI (Dashboard)`
+
+**Tools:** SSIS • MS SQL Server • T-SQL • Power BI • DAX • Power Query
+
+**Status**
+- ✅ Raw data collected
+- ⬜ SSIS ETL packages
+- ⬜ Data warehouse (fact & dimension tables)
+- ⬜ Power BI dashboard
+
+**Highlights**
+- Built SSIS packages to extract, clean and load raw HR data into SQL Server
+- Designed a data warehouse using fact and dimension tables (star schema)
+- Created Power BI dashboards with DAX measures for HR KPIs
+- Automated the data flow from source to report
 
 
 ## 💼 Experience Highlights
