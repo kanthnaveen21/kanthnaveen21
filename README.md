@@ -31,9 +31,7 @@ I have around 4 years of experience in **SQL Server, Power BI and SSRS**, specia
 
 ---
 
-## 📁 Repository Contents
-
-## 📁 Repository Contents
+## 📁 Repository Contents -- https://github.com/kanthnaveen21/My_projects
 
 | Folder | Description |
 
