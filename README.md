@@ -50,7 +50,9 @@ I have around 4 years of experience in **SQL Server, Power BI and SSRS**, specia
 | Project | Tools | Description |
 
 | **Walmart Retail Analytics** | Power BI, DAX, Power Query, Star Schema Modeling | Multi-page retail analytics report featuring Executive Overview, Product Performance, Customer Insights, and Data Modeling on synthetic Walmart-style retail data. |
+
 | **Interactive Excel Sales Dashboard** | Microsoft Excel, Pivot Tables, Slicers, KPI Cards, Formulas | Interactive sales reporting model analyzing 2,700+ order records across 4 regions with dynamic KPI metrics (Revenue, Gross Profit, Units Sold), category breakdowns, and country-level filtering. |
+
 | **Workforce Attendance Management System** | Power BI, DAX, Power Query, Excel Source Data | HR analytics dashboard tracking workforce headcount, attendance rate %, sick leave %, and work-from-home trends with employee and date slicers. |
 
 
