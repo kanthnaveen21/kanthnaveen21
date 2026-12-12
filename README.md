@@ -83,7 +83,7 @@ An end-to-end data pipeline that turns raw HR data into an interactive Power BI 
 
 - **Senior Software Engineer, Clover Infotech**: Power BI and SSRS development, RLS management, report migration, SSRS monitoring dashboard
 - **Associate, PhysicsWallah**: KPI dashboards for enrolments, revenue and attendance using Power BI, Excel and Python
-- **Cognizant Technology Solutions**: Power BI and Looker Studio dashboards, SSIS ETL support, MBR/QBR/YBR reporting, team scorecards
+- **MIS Analyst, Cognizant Technology Solutions**: Power BI and Looker Studio dashboards, SSIS ETL support, MBR/QBR/YBR reporting, team scorecards
 - 🏆 Recognized for Excellent Performance (June 2025) for innovative dashboards
 
 ---
